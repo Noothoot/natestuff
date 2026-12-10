@@ -15,7 +15,7 @@ I have a big interest in the interface between software and hardware. That means
 
 • Built modular RTL blocks with defined interfaces, generating the 40 MHz pixel clock with a PLL and implementing VESA-compliant 800×600 sync timing.
 
-## [_Cube "Cooker"_](https://studentuml-my.sharepoint.com/:v:/g/personal/nathan_uhunsere_student_uml_edu/IQAF4RLn-ykkTpmNC16gzGhKARBo0tY8LtZdKumuNyOQCuw?e=xo9Fcj)
+## [_Cube "Cooker"_](https://youtube.com/shorts/rAqBhaPugVw?feature=share)
 <img width="360" height="404" alt="image" src="https://github.com/user-attachments/assets/8dd430aa-f5b4-4c71-9151-0177f97468ea" />
 <img width="342" height="467" alt="image" src="https://github.com/user-attachments/assets/15ee02e4-efd3-4f63-a121-2cb3a2b02e43" />
 
@@ -25,7 +25,7 @@ I have a big interest in the interface between software and hardware. That means
 
 •	Designed and fabricated a laser-cut enclosure to house the electronics and mechanical components.
 
-# Reaction Wheel Attitude Control Test Bed (In Prohress)
+# Reaction Wheel Attitude Control Test Bed (In Progress)
 • Built a hardware-in-the-loop test bed in which C firmware on a Raspberry Pi Pico 2W closes a PID attitude loop against a Python spacecraft simulation over USB serial.
 
 • Modeled a reaction wheel coupled to a spacecraft body to simulate single-axis attitude dynamics.
