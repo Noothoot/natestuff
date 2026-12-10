@@ -1,6 +1,6 @@
 # Nathan's Project Showcase
 
-Hi there! My name is Nathan Uhunsere, I hold an M.S. in Computer Engineering from the University of Massachusetts Lowell, and this repository showcases some of my work.
+Hi there! My name is Nathan Uhunsere. I hold an M.S. in Computer Engineering from the University of Massachusetts Lowell, and this repository showcases some of my work.
 
 I have a big interest in the interface between software and hardware. That means a lot of embedded systems and robotics. That's enough spiel, though. The show part of show and tell is usually the more engaging part.
 
@@ -9,9 +9,9 @@ I have a big interest in the interface between software and hardware. That means
 ## [_DE10-Lite FPGA Fractal Generator_](https://www.youtube.com/watch?v=ypL_eSWwnSk)
 <img width="357" height="267" alt="image" src="https://github.com/user-attachments/assets/cc960d42-b9c8-42fe-b3ce-6cbbb49dcb72" />
 
-•	Designed a VHDL video engine rendering Mandelbrot and Julia sets sets in real time at 800×600 @ 60 Hz on a 40 MHz pixel clock.
+•	Designed a VHDL video engine rendering Mandelbrot and Julia sets in real time at 800×600 @ 60 Hz on a 40 MHz pixel clock.
 
-• Implemented pipelined RTL architecture for real-time fractal computation. 
+• Implemented a pipelined RTL architecture for real-time fractal computation. 
 
 • Built modular RTL blocks with defined interfaces, generating the 40 MHz pixel clock with a PLL and implementing VESA-compliant 800×600 sync timing.
 
@@ -25,7 +25,7 @@ I have a big interest in the interface between software and hardware. That means
 
 •	Designed and fabricated a laser-cut enclosure to house the electronics and mechanical components.
 
-# Reaction Wheel Attitude Control Test Bed (In Progress)
+## Reaction Wheel Attitude Control Test Bed (In Progress)
 • Built a hardware-in-the-loop test bed in which C firmware on a Raspberry Pi Pico 2W closes a PID attitude loop against a Python spacecraft simulation over USB serial.
 
 • Modeled a reaction wheel coupled to a spacecraft body to simulate single-axis attitude dynamics.
@@ -74,7 +74,7 @@ I have a big interest in the interface between software and hardware. That means
 
 •	Used 555 timers for fully tunable audio oscillation.
 
-•	Constructed and validated analog signal path.
+•	Constructed and validated the analog signal path.
 
 # Design & Fabrication
 ## _3D Printed Test Development Asset_
